@@ -1,16 +1,7 @@
-* Update: ***This Repository is no longer maintined. A completely new REST based tool for this is under development (August 2023)***
-<hr>
-<img src="resources/new_logo1.gif">
+Forked and updated for amazon.ca
 
-[![Discord](https://img.shields.io/discord/863863008329596968?color=%237289da%20&label=FOR%20SUPPORT%20AND%20FAQs%20%20%7C%20JOIN%20DISCORD&style=for-the-badge)](https://discord.gg/wkznBbgBFD)
+Also used devtools to improve the script, doesn't refresh page anymore, checks the offers page in the background. 
 
-```
-
-Please star my repo if this contribution helped you ! Its FREEE !
-
-Please Join Support & FAQ Discord if you have questions.
-
-```
 # FREE Amazon Buy Bot — Open Source GPU/PS5/Xbox Bot
 
 ## Description
@@ -19,11 +10,6 @@ FREE Amazon Buy Bot is an Add to Cart and Auto Checkout Bot. This auto buying bo
 
 "Running a bot can increase your success chances only ; but does not guarantee that you will successfully cart each time. If you do not agree, then please do not use this code."
 
-## Getting Started
-
-1. Create a [github](https://github.com/login?return_to=%2Fkkapuria3) account. It always helps !
-2. Star this repository. Its FREE !
-3. Please follow me here if you like my contribution: [<img src="https://p.kindpng.com/picc/s/726-7262336_deadpool-logo-pixel-art-hd-png-download.png" width="25"/>](https://github.com/kkapuria3)
 
 ### Dependencies
 
@@ -79,28 +65,7 @@ FREE Amazon Buy Bot is an Add to Cart and Auto Checkout Bot. This auto buying bo
 ## Authors
 
 * [Karan Kapuria](https://kkapuria3.github.io/)
-
-<a href="https://www.buymeacoffee.com/kapuriakaran" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
-
-
-## Version History and Changelog
-
-* 1.0-beta - Runs only Testmode.
-* - Code is not complete commented.
-* - No support for Amazon Captcha (Soft Ban) - Future support with local flask server
-* - Dog Pages are not handled
-* 1.1-beta - Fixed Sellers Loop
-* - When in Sellers, Used items are not checked for
-* - Still No support for Amazon Captcha (Soft Ban) & Dog Pages
-* - More code commented
-* 2.0 - Fully Functional Bot with Local Gunicorn Server
-* - Using flask, gunicorn and amazoncapcha; we solve Amazon Captcha (Soft Ban)
-* - No autocheckout yet. *Will be released as minor update later.*
-* - Faster page reload on seller pages (4 Seconds)
-* - When cart is disabled with Dog Pages, it will refresh cart every 10 second
-* - When resellers are disabled, bot will show 0 items and refresh
-* - More code commented
-
+* me
 
 ## License
 
